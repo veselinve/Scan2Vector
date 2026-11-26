@@ -1,0 +1,70 @@
+Scan2Vector — Third-Party Software & Model Notices
+==================================================
+
+Scan2Vector bundles and/or uses the following open-source libraries and models,
+all of which permit closed-source and commercial redistribution under their
+respective permissive, CC-BY, or LGPL licenses:
+
+1. PySide6 / Qt for Python (LGPL v3)
+   - Copyright (C) The Qt Company Ltd.
+   - License: GNU Lesser General Public License v3.0 (LGPL-3.0)
+   - Dynamically linked shared libraries are distributed unmodified in `_internal/PySide6/`
+     so users may inspect or replace them in accordance with LGPL v3.
+   - Source & license: https://doc.qt.io/qtforpython/
+
+2. pypdfium2 & PDFium (Apache-2.0 / BSD-3-Clause)
+   - Copyright (C) PDFium Authors & pypdfium2 Authors
+   - License: Apache License 2.0 / BSD 3-Clause
+   - https://github.com/pypdfium2-team/pypdfium2
+
+3. ReportLab PDF Library (BSD-3-Clause)
+   - Copyright (C) ReportLab Europe Ltd.
+   - License: BSD 3-Clause
+   - https://www.reportlab.com/
+
+4. pikepdf & QPDF (MPL-2.0 / Apache-2.0)
+   - Copyright (C) James R. Barlow (pikepdf) & Jay Berkenbilt (QPDF)
+   - License: Mozilla Public License 2.0 (pikepdf) / Apache 2.0 (QPDF)
+   - https://github.com/pikepdf/pikepdf
+
+5. fontTools (MIT)
+   - Copyright (C) fontTools Contributors
+   - License: MIT License
+   - https://github.com/fonttools/fonttools
+
+6. NDLOCR-Lite (CC BY 4.0)
+   - National Diet Library of Japan (国立国会図書館)
+   - License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+   - Full license and dependency notices included in `tools/ndlocr_lite/LICENCE`
+   - https://github.com/ndl-lab/ndlocr-lite
+
+7. Tesseract OCR (Apache-2.0)
+   - Copyright (C) Google Inc. & Tesseract Contributors
+   - License: Apache License 2.0
+   - https://github.com/tesseract-ocr/tesseract
+
+8. ONNX Runtime (MIT)
+   - Copyright (C) Microsoft Corporation
+   - License: MIT License
+   - https://github.com/microsoft/onnxruntime
+
+9. RapidOCR ONNX Runtime (Apache-2.0)
+   - Copyright (C) RapidAI Contributors
+   - License: Apache License 2.0
+   - https://github.com/RapidAI/RapidOCR
+
+10. OpenCV (Apache-2.0)
+    - Copyright (C) OpenCV Team
+    - License: Apache License 2.0
+    - https://opencv.org/
+
+11. NumPy (BSD-3-Clause), Pillow (MIT-CMU), lxml (BSD-3-Clause),
+    python-docx (MIT), HuggingFace tokenizers (Apache-2.0),
+    Shapely (BSD-3-Clause), pyclipper (MIT), PyYAML (MIT),
+    NetworkX (BSD-3-Clause), tqdm (MIT/MPL-2.0), colorama (BSD-3-Clause),
+    tkinterdnd2 (MIT).
+
+12. PyInstaller (GPL-2.0 with Bootloader Exception)
+    - Used solely as a packaging tool; the PyInstaller Bootloader Exception
+      explicitly permits distributing closed-source executables built with PyInstaller.
+    - https://pyinstaller.org/en/stable/license.html
