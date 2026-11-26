@@ -12,6 +12,10 @@
 
 [⬇️ Download Portable Windows (.zip)](https://github.com/veselinve/Scan2Vector/releases/latest) • [Supported Inputs](#supported-inputs) • [All Export Formats](#export-formats) • [3 Processing Modes](#processing-modes) • [Yomitan Library Hub](#yomitan-hub) • [OCR & Languages](#ocr-engines) • [Quickstart](#quickstart) • [License](#license)
 
+<br/>
+
+<img src="assets/studio_ui_preview.png" alt="Scan2Vector Studio UI" width="900"/>
+
 </div>
 
 ---
