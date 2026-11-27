@@ -28,6 +28,7 @@ Scan2Vector automatically detects the input type, sorts pages in natural numeric
 | Input Type | Supported Formats / Extensions | Notes |
 | :--- | :--- | :--- |
 | **PDF Documents** | `.pdf` | Scanned books, light novels, textbooks, forms, tables, and illustrated PDFs |
+| **EPUB E-Books** | `.epub` | Fixed-Layout manga EPUBs (exact OPF spine page order) and Reflowable EPUB books via Drag & Drop |
 | **Manga & Comic Archives** | `.zip`, `.cbz`, `.rar`, `.cbr`, `.7z`, `.cb7` | Direct streaming without manual extraction; auto-activates Manga Mode |
 | **Image Folders** | Any directory of page images | Natural page sorting (`page_1`, `page_2`, …, `page_10`) |
 | **Single Images** | `.png`, `.jpg`, `.jpeg`, `.webp`, `.bmp`, `.tif`, `.tiff` | Direct OCR, restoration, or vector export from individual scans/screenshots |
@@ -59,14 +60,18 @@ Export any processed document, novel, textbook, or manga into **every major visu
 | **Aozora Bunko Ruby Text** | `_aozora.txt` | Classic Japanese Aozora ruby notation (`漢字《かんじ》`) automatically generated for Japanese documents |
 | **Reflowable E-Book** | `.epub` | Generated alongside text exports so any extracted book can immediately be loaded onto an e-reader |
 
-### One-Click Output Presets in the App
+### One-Click Output Format Choices in the App
+Pick **any individual format** or a **combined preset** directly from the `Output Format` dropdown:
 - `PDF (Selectable Text)`
-- `EPUB 3 (Manga / Illustrated + Selectable Text)`
+- `EPUB 3 (E-Book / Manga)`
+- `Interactive HTML Reader (.html)`
+- `Microsoft Word (.docx)`
+- `Plain Text (.txt)`
+- `Markdown (.md)`
+- `Structured JSON (.json)`
 - `PDF + EPUB 3 (Both)`
-- `Interactive Manga HTML Reader (.html)`
-- `PDF + EPUB 3 + Interactive HTML (All Visual)`
-- `Text Only (TXT, Plain, MD, DOCX, JSON, HTML, Aozora, EPUB)`
-- Plus an **Export All Text Formats** toggle to automatically generate the full 8-format text bundle alongside any PDF / EPUB / HTML output.
+- `PDF + EPUB 3 + HTML (All Visual)`
+- `All Text Formats (TXT, Plain, MD, DOCX, JSON, HTML, EPUB)`
 
 ---
 
